@@ -1,7 +1,7 @@
 import type { Pausable } from '@vueuse/core'
 import type { mastodon } from 'masto'
-import { createRestAPIClient, createStreamingAPIClient } from 'masto'
 import type { Ref } from 'vue'
+import { createRestAPIClient, createStreamingAPIClient } from 'masto'
 import type { ElkInstance } from '../users'
 import type { UserLogin } from '~/types'
 
