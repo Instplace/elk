@@ -1,5 +1,8 @@
+import type { AppInfo } from '~/types'
 // @ts-expect-error virtual import
+import { env } from '#build-info'
 // @ts-expect-error virtual import
+import { driver } from '#storage-config'
 import { $fetch } from 'ofetch'
 
 import kv from 'unstorage/drivers/cloudflare-kv-http'
@@ -10,12 +13,9 @@ import memory from 'unstorage/drivers/memory'
 
 import vercelKVDriver from 'unstorage/drivers/vercel-kv'
 
-import cached from '../cache-driver'
 import { version } from '~/config/env'
 import { APP_NAME } from '~/constants'
-import { driver } from '#storage-config'
-import { env } from '#build-info'
-import type { AppInfo } from '~/types'
+import cached from '../cache-driver'
 
 const storage = useStorage<AppInfo>()
 

@@ -1,8 +1,8 @@
 import type { mastodon } from 'masto'
 
-export const APP_NAME = 'Schezo / Puyo Puyo™ Tetris®'
+export const APP_NAME = 'Elk'
 
-export const DEFAULT_POST_CHARS_LIMIT = 2048
+export const DEFAULT_POST_CHARS_LIMIT = 500
 export const DEFAULT_FONT_SIZE = '15px'
 
 export const ELK_PAGE_LIFECYCLE_FROZEN = 'elk-frozen'

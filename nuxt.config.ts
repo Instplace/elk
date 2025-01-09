@@ -1,6 +1,6 @@
+import type { BuildInfo } from './types'
 import { createResolver, useNuxt } from '@nuxt/kit'
 import { isCI, isDevelopment, isWindows } from 'std-env'
-import type { BuildInfo } from './types'
 import { isPreview } from './config/env'
 import { currentLocales } from './config/i18n'
 import { pwa } from './config/pwa'

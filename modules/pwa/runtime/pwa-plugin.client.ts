@@ -1,6 +1,6 @@
 import type { UnwrapNestedRefs } from 'vue'
-import { useRegisterSW } from 'virtual:pwa-register/vue'
 import type { PwaInjection } from './types'
+import { useRegisterSW } from 'virtual:pwa-register/vue'
 import { STORAGE_KEY_PWA_HIDE_INSTALL } from '~/constants'
 
 export default defineNuxtPlugin(() => {

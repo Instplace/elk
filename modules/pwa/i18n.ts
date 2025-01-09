@@ -1,6 +1,6 @@
+import type { ManifestOptions } from 'vite-plugin-pwa'
 import { Buffer } from 'node:buffer'
 import { readFile } from 'node:fs/promises'
-import type { ManifestOptions } from 'vite-plugin-pwa'
 import { createResolver } from '@nuxt/kit'
 import { getEnv } from '../../config/env'
 import { currentLocales } from '../../config/i18n'

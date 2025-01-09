@@ -1,5 +1,5 @@
-import process from 'node:process'
 import type { Variant } from 'unocss'
+import process from 'node:process'
 import { variantParentMatcher } from '@unocss/preset-mini/utils'
 
 import {

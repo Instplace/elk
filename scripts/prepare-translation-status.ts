@@ -1,10 +1,10 @@
+import type { LocaleEntry } from '../docs/types'
+import type { ElkTranslationStatus } from '~/types/translation-status'
 import { Buffer } from 'node:buffer'
 import { readFile, writeFile } from 'node:fs/promises'
 import { createResolver } from '@nuxt/kit'
 import { flatten } from 'flat'
-import type { LocaleEntry } from '../docs/types'
 import { countryLocaleVariants, currentLocales } from '../config/i18n'
-import type { ElkTranslationStatus } from '~/types/translation-status'
 
 export const localeData: [code: string, file: string[], title: string][]
     = currentLocales.map((l: any) => [l.code, l.files ? l.files : [l.file!], l.name ?? l.code])

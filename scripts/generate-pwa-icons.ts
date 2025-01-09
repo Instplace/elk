@@ -1,6 +1,6 @@
+import type { PngOptions, ResizeOptions } from 'sharp'
 import { rm, writeFile } from 'node:fs/promises'
 import process from 'node:process'
-import type { PngOptions, ResizeOptions } from 'sharp'
 import { resolve } from 'pathe'
 import sharp from 'sharp'
 import ico from 'sharp-ico'
