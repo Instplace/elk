@@ -161,7 +161,7 @@ export default defineNuxtConfig({
       base: '',
     },
     public: {
-      privacyPolicyUrl: 'https://puyopuyotetr.is/privacy-policy',
+      privacyPolicyUrl: 'https://ragnus.puyopuyotetr.is/privacy-policy',
       // We use LibreTranslate (https://github.com/LibreTranslate/LibreTranslate) as
       // our default translation server #76
       translateApi: '',
